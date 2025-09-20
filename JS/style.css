@@ -1,0 +1,24 @@
+body{
+    display: block;
+    justify-items: center;
+    margin: 50px;
+}
+
+button{
+    position:relative;
+    left: 45%;
+    background-color: aquamarine;
+    width: 4cm;
+    height: 1cm;
+    border-radius: 25%;
+}
+
+#displaynum{
+    color: #c62020;
+    font-size: 1000%;
+}
+
+.zoom{
+    width: 10cm;
+    height: 3cm;
+}
